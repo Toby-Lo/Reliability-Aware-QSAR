@@ -251,10 +251,8 @@ conda env create -f environments/env.yaml
 Activate the environment:
 
 ```bash
-conda activate <environment-name>
+conda activate qsar_ml_env
 ```
-
-The environment name should be checked in `environments/env.yaml`.
 
 Some stages may require additional external software or resources, particularly large-scale virtual screening, molecular docking, and molecular dynamics. Check the relevant scripts and input requirements before running these stages.
 
