@@ -1,0 +1,5 @@
+2026-04-12 17:10:56,808 | INFO | Loading split data for split_seed_12345
+2026-04-12 17:10:56,821 | INFO | [1/1] Running y-scrambling for SVC
+2026-04-12 17:12:08,916 | INFO | SVC: actual=0.9502, perm_mean=0.4859, z=2.841, p=0.0020
+2026-04-12 17:12:09,700 | INFO | Saved summary table: models_out/qsar_ml_20260412_162829/split_seed_12345/robustness/y_scrambling_summary.csv
+2026-04-12 17:12:09,700 | INFO | Saved figures under: models_out/qsar_ml_20260412_162829/figures/robustness/split_seed_12345

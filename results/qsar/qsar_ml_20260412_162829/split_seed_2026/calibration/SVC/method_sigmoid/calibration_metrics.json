@@ -1,0 +1,10 @@
+{
+  "split_seed": 2026,
+  "model": "SVC",
+  "method": "sigmoid",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.007963841960634134,
+  "brier_calibrated": 0.017368283810555146,
+  "brier_improvement": -0.009404441849921012
+}

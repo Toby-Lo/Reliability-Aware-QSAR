@@ -1,0 +1,19 @@
+{
+  "split_seed": 12345,
+  "model": "SVC",
+  "method": "sigmoid",
+  "calibration_source": "dev",
+  "n_bins": 10,
+  "raw": {
+    "ece": 0.03892048253142991,
+    "mce": 0.7360078578213094
+  },
+  "calibrated": {
+    "ece": 0.07423883582563973,
+    "mce": 0.4383423791218422
+  },
+  "improvement": {
+    "ece": -0.03531835329420981,
+    "mce": 0.2976654786994672
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "split_seed": 12345,
+  "model": "SVC",
+  "method": "sigmoid",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.03171082770759136,
+  "brier_calibrated": 0.03592848161376339,
+  "brier_improvement": -0.004217653906172035,
+  "ece_raw": 0.03892048253142991,
+  "ece_calibrated": 0.07423883582563973,
+  "ece_improvement": -0.03531835329420981,
+  "mce_raw": 0.7360078578213094,
+  "mce_calibrated": 0.4383423791218422,
+  "mce_improvement": 0.2976654786994672
+}

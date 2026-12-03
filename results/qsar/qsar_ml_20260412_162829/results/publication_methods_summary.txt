@@ -1,0 +1,129 @@
+1) Data and Feature Configuration
+- Input file: /home/wiky/TobyLo/Project/1.2QSAR-simple-ml/data/NSD2/nsd2_final_dataset_fingerprint_descriptor.csv
+- Sample counts: total=530, active=396, inactive=134
+- Split strategy: method=scaffold, external_test_size=0.2, split_seeds=[4, 9, 26, 123, 256, 999, 2026, 12345, 26535, 31415], cv_folds=5
+- Morgan fingerprints: 2048 bits, source=reused input columns
+- RDKit descriptors: n=20, source=reused input columns
+- Descriptor preview: MolWt, MolLogP, NumHDonors, NumHAcceptors, NumRotatableBonds, TPSA, ...
+
+2) Models and Training Strategy
+- Models: LR, RFC, SVC, XGBC, ETC, MLP
+- FP filtering: variance_threshold=0.05, correlation_threshold=0.9
+- Feature concatenation: fp_first (filtered fingerprint block + descriptor block)
+- Scaling policy: descriptor-only scaling for LR/SVC/MLP; raw descriptors for tree models
+- Hyperparameter tuning: enabled=True, search_type=grid, cv_folds=3, scoring=matthews_corrcoef
+- Thresholding: enabled=True, selection_rule=max_mcc
+- Threshold selection protocol: compute Youden-J and Max-F1 on OOF predictions, lock one threshold, then apply it directly to external test (no threshold search on test set)
+- Augmentation: enabled=False, n_augments=1, descriptor_mode=reuse_original
+
+3) Outputs and Reproducibility
+- Run directory: /home/wiky/TobyLo/Project/1.2QSAR-simple-ml/models_out/qsar_ml_20260412_162829
+- Per-seed outputs: CV metrics (fold_results.csv, cv_summary.csv), external metrics/predictions (external_test_results.csv, external_test_predictions.csv)
+- Threshold outputs: threshold_selection_summary.csv, threshold_curves_data.csv
+- Artifacts: model.joblib, scaler.joblib, fp_mask.npy, feature_config.json
+- Aggregated outputs: results/all_seed_*
+- Effective config source: config file: /home/wiky/TobyLo/Project/1.2QSAR-simple-ml/config/nsd2_ml.yaml
+- Full effective parameters (JSON):
+{
+  "input_path": "data/NSD2/nsd2_final_dataset_fingerprint_descriptor.csv",
+  "output_root": "models_out",
+  "task": "classification",
+  "smiles_column": "smiles",
+  "label_column": "label",
+  "id_column": "molecule_chembl_id",
+  "seed": 42,
+  "split_seeds": [
+    4,
+    9,
+    26,
+    123,
+    256,
+    999,
+    2026,
+    12345,
+    26535,
+    31415
+  ],
+  "folds": 5,
+  "selected_models": [
+    "LR",
+    "RFC",
+    "SVC",
+    "XGBC",
+    "ETC",
+    "MLP"
+  ],
+  "descriptor_names": [
+    "MolWt",
+    "MolLogP",
+    "NumHDonors",
+    "NumHAcceptors",
+    "NumRotatableBonds",
+    "TPSA",
+    "HeavyAtomCount",
+    "NumValenceElectrons",
+    "NumAliphaticRings",
+    "NumAromaticRings",
+    "FractionCSP3",
+    "RingCount",
+    "LabuteASA",
+    "VSA_EState1",
+    "VSA_EState2",
+    "SlogP_VSA1",
+    "SlogP_VSA2",
+    "SMR_VSA1",
+    "SMR_VSA2",
+    "EState_VSA1"
+  ],
+  "split_method": "scaffold",
+  "test_size": 0.2,
+  "variance_threshold": 0.05,
+  "correlation_threshold": 0.9,
+  "augmentation": {
+    "use_smiles_augmentation": 0,
+    "n_augments": 1,
+    "method": "random_smiles",
+    "apply_to": "train_only",
+    "descriptor_mode": "reuse_original"
+  },
+  "hyperparameter_tuning": {
+    "enabled": 1,
+    "search_type": "grid",
+    "target_models": [
+      "LR",
+      "RFC",
+      "SVC",
+      "XGBC",
+      "ETC",
+      "MLP"
+    ],
+    "n_iter": 2,
+    "cv_folds": 3,
+    "scoring": "matthews_corrcoef",
+    "n_jobs": 16
+  },
+  "thresholding": {
+    "enabled": 1,
+    "classification_threshold": 0.5,
+    "tune_in_cv": 0,
+    "tune_metric": "mcc",
+    "candidate_thresholds": [
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.55,
+      0.6,
+      0.65,
+      0.7
+    ],
+    "selection_rule": "max_mcc",
+    "curve_points": 501
+  },
+  "descriptor_missing": {
+    "strategy": "zero",
+    "impute_value": 0.0,
+    "indicator_suffix": "__isna"
+  }
+}

@@ -1,0 +1,156 @@
+2026-04-12 16:47:54,872 | INFO | Loading input data from data/NSD2/nsd2_final_dataset_feature_fingerprint.csv
+2026-04-12 16:48:30,204 | INFO | Loading input data from data/NSD2/nsd2_final_dataset_fingerprint_descriptor.csv
+2026-04-12 16:48:30,335 | INFO | Processing split_seed_123
+2026-04-12 16:48:41,770 | INFO | split_seed_123 ETC sigmoid: Brier raw=0.0012, cal=0.0119
+2026-04-12 16:48:52,419 | INFO | split_seed_123 ETC isotonic: Brier raw=0.0012, cal=0.0030
+2026-04-12 16:48:53,342 | INFO | split_seed_123 LR sigmoid: Brier raw=0.0228, cal=0.0392
+2026-04-12 16:48:54,146 | INFO | split_seed_123 LR isotonic: Brier raw=0.0228, cal=0.0290
+2026-04-12 16:48:59,257 | INFO | split_seed_123 MLP sigmoid: Brier raw=0.0037, cal=0.0231
+2026-04-12 16:49:04,085 | INFO | split_seed_123 MLP isotonic: Brier raw=0.0037, cal=0.0165
+2026-04-12 16:49:10,512 | INFO | split_seed_123 RFC sigmoid: Brier raw=0.0099, cal=0.0151
+2026-04-12 16:49:16,680 | INFO | split_seed_123 RFC isotonic: Brier raw=0.0099, cal=0.0104
+2026-04-12 16:49:17,681 | INFO | split_seed_123 SVC sigmoid: Brier raw=0.0322, cal=0.0390
+2026-04-12 16:49:18,669 | INFO | split_seed_123 SVC isotonic: Brier raw=0.0322, cal=0.0387
+2026-04-12 16:49:23,785 | INFO | split_seed_123 XGBC sigmoid: Brier raw=0.0037, cal=0.0218
+2026-04-12 16:49:28,489 | INFO | split_seed_123 XGBC isotonic: Brier raw=0.0037, cal=0.0142
+2026-04-12 16:49:28,489 | INFO | Processing split_seed_12345
+2026-04-12 16:49:34,205 | INFO | split_seed_12345 ETC sigmoid: Brier raw=0.0000, cal=0.0131
+2026-04-12 16:49:39,404 | INFO | split_seed_12345 ETC isotonic: Brier raw=0.0000, cal=0.0027
+2026-04-12 16:49:40,328 | INFO | split_seed_12345 LR sigmoid: Brier raw=0.0412, cal=0.0550
+2026-04-12 16:49:41,148 | INFO | split_seed_12345 LR isotonic: Brier raw=0.0412, cal=0.0451
+2026-04-12 16:49:50,041 | INFO | split_seed_12345 MLP sigmoid: Brier raw=0.0057, cal=0.0345
+2026-04-12 16:49:58,829 | INFO | split_seed_12345 MLP isotonic: Brier raw=0.0057, cal=0.0238
+2026-04-12 16:50:12,358 | INFO | split_seed_12345 RFC sigmoid: Brier raw=0.0327, cal=0.0371
+2026-04-12 16:50:25,484 | INFO | split_seed_12345 RFC isotonic: Brier raw=0.0327, cal=0.0305
+2026-04-12 16:50:26,494 | INFO | split_seed_12345 SVC sigmoid: Brier raw=0.0317, cal=0.0359
+2026-04-12 16:50:27,493 | INFO | split_seed_12345 SVC isotonic: Brier raw=0.0317, cal=0.0263
+2026-04-12 16:50:32,497 | INFO | split_seed_12345 XGBC sigmoid: Brier raw=0.0037, cal=0.0320
+2026-04-12 16:50:37,417 | INFO | split_seed_12345 XGBC isotonic: Brier raw=0.0037, cal=0.0188
+2026-04-12 16:50:37,418 | INFO | Processing split_seed_2026
+2026-04-12 16:50:43,033 | INFO | split_seed_2026 ETC sigmoid: Brier raw=0.0012, cal=0.0099
+2026-04-12 16:50:48,189 | INFO | split_seed_2026 ETC isotonic: Brier raw=0.0012, cal=0.0032
+2026-04-12 16:50:49,104 | INFO | split_seed_2026 LR sigmoid: Brier raw=0.0227, cal=0.0384
+2026-04-12 16:50:49,909 | INFO | split_seed_2026 LR isotonic: Brier raw=0.0227, cal=0.0332
+2026-04-12 16:50:55,953 | INFO | split_seed_2026 MLP sigmoid: Brier raw=0.0062, cal=0.0224
+2026-04-12 16:51:01,406 | INFO | split_seed_2026 MLP isotonic: Brier raw=0.0062, cal=0.0130
+2026-04-12 16:51:07,789 | INFO | split_seed_2026 RFC sigmoid: Brier raw=0.0083, cal=0.0127
+2026-04-12 16:51:13,942 | INFO | split_seed_2026 RFC isotonic: Brier raw=0.0083, cal=0.0061
+2026-04-12 16:51:14,911 | INFO | split_seed_2026 SVC sigmoid: Brier raw=0.0080, cal=0.0174
+2026-04-12 16:51:15,829 | INFO | split_seed_2026 SVC isotonic: Brier raw=0.0080, cal=0.0078
+2026-04-12 16:51:18,743 | INFO | split_seed_2026 XGBC sigmoid: Brier raw=0.0091, cal=0.0205
+2026-04-12 16:51:21,562 | INFO | split_seed_2026 XGBC isotonic: Brier raw=0.0091, cal=0.0185
+2026-04-12 16:51:21,562 | INFO | Processing split_seed_256
+2026-04-12 16:51:27,093 | INFO | split_seed_256 ETC sigmoid: Brier raw=0.0283, cal=0.0310
+2026-04-12 16:51:32,206 | INFO | split_seed_256 ETC isotonic: Brier raw=0.0283, cal=0.0275
+2026-04-12 16:51:32,978 | INFO | split_seed_256 LR sigmoid: Brier raw=0.0260, cal=0.0451
+2026-04-12 16:51:33,718 | INFO | split_seed_256 LR isotonic: Brier raw=0.0260, cal=0.0335
+2026-04-12 16:51:38,138 | INFO | split_seed_256 MLP sigmoid: Brier raw=0.0102, cal=0.0361
+2026-04-12 16:51:42,545 | INFO | split_seed_256 MLP isotonic: Brier raw=0.0102, cal=0.0209
+2026-04-12 16:51:49,028 | INFO | split_seed_256 RFC sigmoid: Brier raw=0.0084, cal=0.0147
+2026-04-12 16:51:55,237 | INFO | split_seed_256 RFC isotonic: Brier raw=0.0084, cal=0.0107
+2026-04-12 16:51:56,235 | INFO | split_seed_256 SVC sigmoid: Brier raw=0.0257, cal=0.0292
+2026-04-12 16:51:57,179 | INFO | split_seed_256 SVC isotonic: Brier raw=0.0257, cal=0.0233
+2026-04-12 16:52:00,125 | INFO | split_seed_256 XGBC sigmoid: Brier raw=0.0090, cal=0.0189
+2026-04-12 16:52:02,995 | INFO | split_seed_256 XGBC isotonic: Brier raw=0.0090, cal=0.0151
+2026-04-12 16:52:02,995 | INFO | Processing split_seed_26
+2026-04-12 16:52:08,568 | INFO | split_seed_26 ETC sigmoid: Brier raw=0.0276, cal=0.0285
+2026-04-12 16:52:13,697 | INFO | split_seed_26 ETC isotonic: Brier raw=0.0276, cal=0.0225
+2026-04-12 16:52:14,616 | INFO | split_seed_26 LR sigmoid: Brier raw=0.0714, cal=0.0721
+2026-04-12 16:52:15,426 | INFO | split_seed_26 LR isotonic: Brier raw=0.0714, cal=0.0643
+2026-04-12 16:52:23,373 | INFO | split_seed_26 MLP sigmoid: Brier raw=0.0025, cal=0.0316
+2026-04-12 16:52:31,239 | INFO | split_seed_26 MLP isotonic: Brier raw=0.0025, cal=0.0113
+2026-04-12 16:52:37,689 | INFO | split_seed_26 RFC sigmoid: Brier raw=0.0064, cal=0.0084
+2026-04-12 16:52:43,860 | INFO | split_seed_26 RFC isotonic: Brier raw=0.0064, cal=0.0042
+2026-04-12 16:52:44,856 | INFO | split_seed_26 SVC sigmoid: Brier raw=0.0347, cal=0.0365
+2026-04-12 16:52:45,886 | INFO | split_seed_26 SVC isotonic: Brier raw=0.0347, cal=0.0337
+2026-04-12 16:52:49,457 | INFO | split_seed_26 XGBC sigmoid: Brier raw=0.0011, cal=0.0178
+2026-04-12 16:52:52,813 | INFO | split_seed_26 XGBC isotonic: Brier raw=0.0011, cal=0.0099
+2026-04-12 16:52:52,813 | INFO | Processing split_seed_26535
+2026-04-12 16:52:58,443 | INFO | split_seed_26535 ETC sigmoid: Brier raw=0.0083, cal=0.0197
+2026-04-12 16:53:03,617 | INFO | split_seed_26535 ETC isotonic: Brier raw=0.0083, cal=0.0117
+2026-04-12 16:53:04,398 | INFO | split_seed_26535 LR sigmoid: Brier raw=0.0300, cal=0.0446
+2026-04-12 16:53:05,152 | INFO | split_seed_26535 LR isotonic: Brier raw=0.0300, cal=0.0381
+2026-04-12 16:53:11,081 | INFO | split_seed_26535 MLP sigmoid: Brier raw=0.0138, cal=0.0393
+2026-04-12 16:53:17,052 | INFO | split_seed_26535 MLP isotonic: Brier raw=0.0138, cal=0.0237
+2026-04-12 16:53:30,659 | INFO | split_seed_26535 RFC sigmoid: Brier raw=0.0410, cal=0.0413
+2026-04-12 16:53:43,900 | INFO | split_seed_26535 RFC isotonic: Brier raw=0.0410, cal=0.0375
+2026-04-12 16:53:44,869 | INFO | split_seed_26535 SVC sigmoid: Brier raw=0.0352, cal=0.0451
+2026-04-12 16:53:45,822 | INFO | split_seed_26535 SVC isotonic: Brier raw=0.0352, cal=0.0391
+2026-04-12 16:53:49,549 | INFO | split_seed_26535 XGBC sigmoid: Brier raw=0.0041, cal=0.0268
+2026-04-12 16:53:53,073 | INFO | split_seed_26535 XGBC isotonic: Brier raw=0.0041, cal=0.0178
+2026-04-12 16:53:53,073 | INFO | Processing split_seed_31415
+2026-04-12 16:53:58,692 | INFO | split_seed_31415 ETC sigmoid: Brier raw=0.0359, cal=0.0376
+2026-04-12 16:54:03,791 | INFO | split_seed_31415 ETC isotonic: Brier raw=0.0359, cal=0.0306
+2026-04-12 16:54:04,709 | INFO | split_seed_31415 LR sigmoid: Brier raw=0.0487, cal=0.0545
+2026-04-12 16:54:05,555 | INFO | split_seed_31415 LR isotonic: Brier raw=0.0487, cal=0.0469
+2026-04-12 16:54:18,692 | INFO | split_seed_31415 MLP sigmoid: Brier raw=0.0081, cal=0.0233
+2026-04-12 16:54:31,792 | INFO | split_seed_31415 MLP isotonic: Brier raw=0.0081, cal=0.0129
+2026-04-12 16:54:38,205 | INFO | split_seed_31415 RFC sigmoid: Brier raw=0.0092, cal=0.0156
+2026-04-12 16:54:44,412 | INFO | split_seed_31415 RFC isotonic: Brier raw=0.0092, cal=0.0094
+2026-04-12 16:54:45,370 | INFO | split_seed_31415 SVC sigmoid: Brier raw=0.0223, cal=0.0315
+2026-04-12 16:54:46,321 | INFO | split_seed_31415 SVC isotonic: Brier raw=0.0223, cal=0.0227
+2026-04-12 16:54:48,471 | INFO | split_seed_31415 XGBC sigmoid: Brier raw=0.0077, cal=0.0237
+2026-04-12 16:54:50,472 | INFO | split_seed_31415 XGBC isotonic: Brier raw=0.0077, cal=0.0157
+2026-04-12 16:54:50,472 | INFO | Processing split_seed_4
+2026-04-12 16:55:01,632 | INFO | split_seed_4 ETC sigmoid: Brier raw=0.0000, cal=0.0118
+2026-04-12 16:55:12,110 | INFO | split_seed_4 ETC isotonic: Brier raw=0.0000, cal=0.0039
+2026-04-12 16:55:13,040 | INFO | split_seed_4 LR sigmoid: Brier raw=0.0298, cal=0.0438
+2026-04-12 16:55:13,856 | INFO | split_seed_4 LR isotonic: Brier raw=0.0298, cal=0.0320
+2026-04-12 16:55:21,996 | INFO | split_seed_4 MLP sigmoid: Brier raw=0.0106, cal=0.0273
+2026-04-12 16:55:30,047 | INFO | split_seed_4 MLP isotonic: Brier raw=0.0106, cal=0.0127
+2026-04-12 16:55:36,457 | INFO | split_seed_4 RFC sigmoid: Brier raw=0.0352, cal=0.0384
+2026-04-12 16:55:42,650 | INFO | split_seed_4 RFC isotonic: Brier raw=0.0352, cal=0.0286
+2026-04-12 16:55:43,626 | INFO | split_seed_4 SVC sigmoid: Brier raw=0.0050, cal=0.0203
+2026-04-12 16:55:44,590 | INFO | split_seed_4 SVC isotonic: Brier raw=0.0050, cal=0.0067
+2026-04-12 16:55:48,334 | INFO | split_seed_4 XGBC sigmoid: Brier raw=0.0015, cal=0.0214
+2026-04-12 16:55:51,900 | INFO | split_seed_4 XGBC isotonic: Brier raw=0.0015, cal=0.0114
+2026-04-12 16:55:51,900 | INFO | Processing split_seed_9
+2026-04-12 16:55:57,520 | INFO | split_seed_9 ETC sigmoid: Brier raw=0.0000, cal=0.0083
+2026-04-12 16:56:02,693 | INFO | split_seed_9 ETC isotonic: Brier raw=0.0000, cal=0.0016
+2026-04-12 16:56:03,455 | INFO | split_seed_9 LR sigmoid: Brier raw=0.0428, cal=0.0501
+2026-04-12 16:56:04,190 | INFO | split_seed_9 LR isotonic: Brier raw=0.0428, cal=0.0436
+2026-04-12 16:56:11,558 | INFO | split_seed_9 MLP sigmoid: Brier raw=0.0048, cal=0.0225
+2026-04-12 16:56:18,819 | INFO | split_seed_9 MLP isotonic: Brier raw=0.0048, cal=0.0089
+2026-04-12 16:56:32,455 | INFO | split_seed_9 RFC sigmoid: Brier raw=0.0062, cal=0.0120
+2026-04-12 16:56:45,657 | INFO | split_seed_9 RFC isotonic: Brier raw=0.0062, cal=0.0072
+2026-04-12 16:56:46,573 | INFO | split_seed_9 SVC sigmoid: Brier raw=0.0165, cal=0.0263
+2026-04-12 16:56:47,481 | INFO | split_seed_9 SVC isotonic: Brier raw=0.0165, cal=0.0168
+2026-04-12 16:56:49,553 | INFO | split_seed_9 XGBC sigmoid: Brier raw=0.0025, cal=0.0201
+2026-04-12 16:56:51,613 | INFO | split_seed_9 XGBC isotonic: Brier raw=0.0025, cal=0.0144
+2026-04-12 16:56:51,613 | INFO | Processing split_seed_999
+2026-04-12 16:56:57,281 | INFO | split_seed_999 ETC sigmoid: Brier raw=0.0000, cal=0.0075
+2026-04-12 16:57:02,438 | INFO | split_seed_999 ETC isotonic: Brier raw=0.0000, cal=0.0026
+2026-04-12 16:57:03,423 | INFO | split_seed_999 LR sigmoid: Brier raw=0.0055, cal=0.0409
+2026-04-12 16:57:04,300 | INFO | split_seed_999 LR isotonic: Brier raw=0.0055, cal=0.0288
+2026-04-12 16:57:10,297 | INFO | split_seed_999 MLP sigmoid: Brier raw=0.0063, cal=0.0234
+2026-04-12 16:57:16,097 | INFO | split_seed_999 MLP isotonic: Brier raw=0.0063, cal=0.0171
+2026-04-12 16:57:29,754 | INFO | split_seed_999 RFC sigmoid: Brier raw=0.0072, cal=0.0104
+2026-04-12 16:57:42,845 | INFO | split_seed_999 RFC isotonic: Brier raw=0.0072, cal=0.0073
+2026-04-12 16:57:43,784 | INFO | split_seed_999 SVC sigmoid: Brier raw=0.0233, cal=0.0287
+2026-04-12 16:57:44,712 | INFO | split_seed_999 SVC isotonic: Brier raw=0.0233, cal=0.0213
+2026-04-12 16:57:48,660 | INFO | split_seed_999 XGBC sigmoid: Brier raw=0.0019, cal=0.0125
+2026-04-12 16:57:52,364 | INFO | split_seed_999 XGBC isotonic: Brier raw=0.0019, cal=0.0081
+2026-04-12 16:57:52,367 | INFO | Saved calibration summary: models_out/qsar_ml_20260412_162829/results/calibration_summary.csv
+2026-04-12 16:57:52,370 | INFO | Saved CV prediction Brier summary: models_out/qsar_ml_20260412_162829/results/calibration_cv_prediction_brier.csv
+2026-04-13 12:39:24,677 | INFO | Loading input data from data/NSD2/nsd2_final_dataset_feature_fingerprint.csv
+2026-04-13 12:39:24,761 | INFO | Processing split_seed_123
+2026-04-13 12:39:28,619 | INFO | split_seed_123 ETC sigmoid: Brier raw=0.0012, cal=0.0119
+2026-04-13 12:39:31,605 | INFO | split_seed_123 ETC isotonic: Brier raw=0.0012, cal=0.0030
+2026-04-13 12:39:31,926 | INFO | split_seed_123 LR sigmoid: Brier raw=0.0228, cal=0.0392
+2026-04-13 12:39:32,196 | INFO | split_seed_123 LR isotonic: Brier raw=0.0228, cal=0.0290
+2026-04-13 12:39:37,128 | INFO | split_seed_123 MLP sigmoid: Brier raw=0.0037, cal=0.0231
+2026-04-13 12:39:41,526 | INFO | split_seed_123 MLP isotonic: Brier raw=0.0037, cal=0.0165
+2026-04-13 12:39:43,881 | INFO | split_seed_123 RFC sigmoid: Brier raw=0.0099, cal=0.0151
+2026-04-13 12:39:45,726 | INFO | split_seed_123 RFC isotonic: Brier raw=0.0099, cal=0.0104
+2026-04-13 12:39:46,126 | INFO | split_seed_123 SVC sigmoid: Brier raw=0.0322, cal=0.0390
+2026-04-13 12:39:46,484 | INFO | split_seed_123 SVC isotonic: Brier raw=0.0322, cal=0.0387
+2026-04-13 12:39:54,777 | INFO | split_seed_123 XGBC sigmoid: Brier raw=0.0037, cal=0.0218
+2026-04-13 12:39:57,725 | INFO | split_seed_123 XGBC isotonic: Brier raw=0.0037, cal=0.0142
+2026-04-13 12:39:57,726 | INFO | Processing split_seed_12345
+2026-04-13 12:40:00,071 | INFO | split_seed_12345 ETC sigmoid: Brier raw=0.0000, cal=0.0131
+2026-05-08 20:58:27,148 | INFO | Loading input data from data/NSD2/nsd2_final_dataset_feature_fingerprint.csv
+2026-05-08 20:58:27,247 | INFO | Processing split_seed_12345
+2026-05-08 20:58:27,494 | INFO | split_seed_12345 SVC sigmoid: Brier raw=0.0317, cal=0.0359
+2026-05-08 20:58:27,586 | INFO | split_seed_12345 SVC isotonic: Brier raw=0.0317, cal=0.0263
+2026-05-08 20:58:27,588 | INFO | Saved calibration summary: models_out/qsar_ml_20260412_162829/results/calibration_summary.csv
+2026-05-08 20:58:27,589 | INFO | Saved CV prediction Brier summary: models_out/qsar_ml_20260412_162829/results/calibration_cv_prediction_brier.csv

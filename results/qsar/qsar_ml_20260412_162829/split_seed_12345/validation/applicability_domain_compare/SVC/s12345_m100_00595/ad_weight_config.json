@@ -1,0 +1,9 @@
+{
+  "w1_tanimoto": 1.0,
+  "w2_cosine": 0.0,
+  "w3_similarity": 0.05,
+  "w4_density": 0.95,
+  "correlation": -0.22017563867346365,
+  "config_id": "leverage_SVC_seed12345",
+  "timestamp": "2026-04-18 12:00:05.310039"
+}

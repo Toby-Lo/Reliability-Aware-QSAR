@@ -1,0 +1,19 @@
+{
+  "split_seed": 12345,
+  "model": "SVC",
+  "method": "isotonic",
+  "calibration_source": "dev",
+  "n_bins": 10,
+  "raw": {
+    "ece": 0.03892048253142991,
+    "mce": 0.7360078578213094
+  },
+  "calibrated": {
+    "ece": 0.022316215550493675,
+    "mce": 0.19707068618654422
+  },
+  "improvement": {
+    "ece": 0.016604266980936238,
+    "mce": 0.5389371716347652
+  }
+}

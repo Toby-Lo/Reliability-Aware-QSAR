@@ -1,0 +1,8 @@
+Step,Remaining records,Remaining unique compounds,Active,Inactive
+Raw ChEMBL records,2124,1265,,
+IC₅₀ only,673,607,,
+Exact “=” only,595,534,,
+nM only,589,532,,
+After standardization,589,530,,
+After duplicate aggregation,530,530,,
+Final classification,530,530,396,134

@@ -1,0 +1,10 @@
+{
+  "split_seed": 999,
+  "model": "RFC",
+  "method": "sigmoid",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.007166720763723151,
+  "brier_calibrated": 0.010364634787825365,
+  "brier_improvement": -0.0031979140241022138
+}

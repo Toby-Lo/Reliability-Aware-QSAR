@@ -1,0 +1,10 @@
+{
+  "split_seed": 256,
+  "model": "MLP",
+  "method": "sigmoid",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.010230128704714106,
+  "brier_calibrated": 0.03614165921701469,
+  "brier_improvement": -0.025911530512300586
+}

@@ -1,0 +1,20 @@
+{
+  "model": "SVC",
+  "task": "classification",
+  "split_seed": 12345,
+  "input_mode": "scaled",
+  "shap_method": "kernel",
+  "shap_model_output": "probability",
+  "n_external_total": 111,
+  "n_explained": 111,
+  "n_features": 149,
+  "base_value": 0.6273616183138778,
+  "model_path": "models_out/qsar_ml_20260412_162829/split_seed_12345/models/full_dev/SVC/seed_12345/model.joblib",
+  "background_path": "models_out/qsar_ml_20260412_162829/split_seed_12345/data/shap/background_SVC.npz",
+  "explain_external_path": "models_out/qsar_ml_20260412_162829/split_seed_12345/data/shap/explain_external_SVC.npz",
+  "exports": {
+    "feature_importance_csv": "models_out/qsar_ml_20260412_162829/split_seed_12345/shap_analysis/SVC/feature_importance.csv",
+    "shap_values_external_npz": "models_out/qsar_ml_20260412_162829/split_seed_12345/shap_analysis/SVC/shap_values_external.npz",
+    "fp_motif_demasked_csv": "models_out/qsar_ml_20260412_162829/split_seed_12345/shap_analysis/SVC/fp_motif_demasked.csv"
+  }
+}

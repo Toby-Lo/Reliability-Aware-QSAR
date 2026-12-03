@@ -1,0 +1,10 @@
+{
+  "split_seed": 9,
+  "model": "XGBC",
+  "method": "isotonic",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.0024573996907259407,
+  "brier_calibrated": 0.014415995565894643,
+  "brier_improvement": -0.011958595875168702
+}

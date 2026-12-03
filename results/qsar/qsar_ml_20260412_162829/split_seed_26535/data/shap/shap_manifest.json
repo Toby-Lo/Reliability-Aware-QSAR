@@ -1,0 +1,60 @@
+{
+  "split_seed": 26535,
+  "background_max_samples": 256,
+  "rows": [
+    {
+      "model": "LR",
+      "input_mode": "scaled",
+      "background_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/background_LR.npz",
+      "explain_external_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/explain_external_LR.npz",
+      "background_n": 256,
+      "explain_external_n": 111,
+      "n_features": 152
+    },
+    {
+      "model": "RFC",
+      "input_mode": "tree_raw",
+      "background_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/background_RFC.npz",
+      "explain_external_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/explain_external_RFC.npz",
+      "background_n": 256,
+      "explain_external_n": 111,
+      "n_features": 152
+    },
+    {
+      "model": "SVC",
+      "input_mode": "scaled",
+      "background_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/background_SVC.npz",
+      "explain_external_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/explain_external_SVC.npz",
+      "background_n": 256,
+      "explain_external_n": 111,
+      "n_features": 152
+    },
+    {
+      "model": "XGBC",
+      "input_mode": "tree_raw",
+      "background_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/background_XGBC.npz",
+      "explain_external_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/explain_external_XGBC.npz",
+      "background_n": 256,
+      "explain_external_n": 111,
+      "n_features": 152
+    },
+    {
+      "model": "ETC",
+      "input_mode": "tree_raw",
+      "background_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/background_ETC.npz",
+      "explain_external_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/explain_external_ETC.npz",
+      "background_n": 256,
+      "explain_external_n": 111,
+      "n_features": 152
+    },
+    {
+      "model": "MLP",
+      "input_mode": "scaled",
+      "background_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/background_MLP.npz",
+      "explain_external_path": "models_out/qsar_ml_20260412_162829/split_seed_26535/data/shap/explain_external_MLP.npz",
+      "background_n": 256,
+      "explain_external_n": 111,
+      "n_features": 152
+    }
+  ]
+}

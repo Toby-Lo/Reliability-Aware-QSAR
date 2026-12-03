@@ -1,0 +1,10 @@
+{
+  "split_seed": 9,
+  "model": "SVC",
+  "method": "isotonic",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.016545501181745678,
+  "brier_calibrated": 0.016755875031209486,
+  "brier_improvement": -0.00021037384946380813
+}

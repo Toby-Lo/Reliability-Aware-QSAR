@@ -1,0 +1,11 @@
+Split seed,Development compounds,External compounds,Development scaffolds,External scaffolds,Development actives,Development inactives,External actives,External inactives,Dominant scaffold in development,Dominant scaffold in external test
+123,419,111,117,69,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc(-c2nc[nH]c2-c2cccc3ccccc23)cc1
+12345,419,111,130,57,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc(OCCn2cnc3cncnc32)cc1
+2026,419,111,127,59,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc2c(NC3CCNCC3)ncnc2c1
+256,419,111,128,58,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc2c(NC3CCNCC3)ncnc2c1
+26,419,111,124,64,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc2c(NC3CCNCC3)ncnc2c1
+26535,419,111,152,34,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCC(c4ccccn4)C3)cn2)cc1
+31415,419,111,149,37,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCC(c4ccccn4)C3)cn2)cc1
+4,419,111,125,62,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc2c(NC3CCNCC3)ncnc2c1
+9,419,111,127,61,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc2c(NC3CCNCC3)ncnc2c1
+999,419,111,149,37,317,102,79,32,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCCC3)cn2)cc1,c1ccc(-c2cc(Cn3cnc4cncnc43)c(N3CCCC(c4ccccn4)C3)cn2)cc1

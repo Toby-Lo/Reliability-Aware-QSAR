@@ -1,0 +1,27 @@
+(torch) lotus@TobyLo-Laptop:~/projects/1.5.1ml_simple_QSAR$ python - <<'PY'
+import pandas as pd
+from pathlib import Path
+
+path = Path("models_out/qsar_ml_20260412_162829/split_seed_12345/robustness/SVC/y_scrambling_permutations.csv")
+
+df = pd.read_csv(path)
+
+actual_roc_auc = 0.9501582278481012
+actual_mcc = 0.7420489800513143
+n = len(df)
+
+r_roc = (df["roc_auc"] >= actual_roc_auc).sum()
+p_roc = (r_roc + 1) / (n + 1)
+
+PYint("std scrambled MCC:", df["mcc"].std(ddof=0))ddof=0))
+n permutations: 500
+max scrambled ROC-AUC: 0.8690664556962026
+max scrambled MCC: 0.2128336560265191
+ROC-AUC r: 0
+ROC-AUC empirical p: 0.001996007984031936
+MCC r: 0
+MCC empirical p: 0.001996007984031936
+mean scrambled ROC-AUC: 0.4859264240506329
+std scrambled ROC-AUC: 0.16337769502734983
+mean scrambled MCC: 0.0001259125680103942
+std scrambled MCC: 0.021868347642383233

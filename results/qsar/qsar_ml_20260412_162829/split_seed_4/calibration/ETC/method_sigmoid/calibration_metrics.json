@@ -1,0 +1,10 @@
+{
+  "split_seed": 4,
+  "model": "ETC",
+  "method": "sigmoid",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.0,
+  "brier_calibrated": 0.011755027197808582,
+  "brier_improvement": -0.011755027197808582
+}

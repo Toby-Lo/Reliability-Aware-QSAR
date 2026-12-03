@@ -1,0 +1,10 @@
+{
+  "split_seed": 123,
+  "model": "ETC",
+  "method": "isotonic",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.0011933174224343676,
+  "brier_calibrated": 0.0030442094073157774,
+  "brier_improvement": -0.0018508919848814098
+}

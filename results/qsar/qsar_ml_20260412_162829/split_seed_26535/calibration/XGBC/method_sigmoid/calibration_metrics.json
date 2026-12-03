@@ -1,0 +1,10 @@
+{
+  "split_seed": 26535,
+  "model": "XGBC",
+  "method": "sigmoid",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.004095971268808248,
+  "brier_calibrated": 0.026763091045343378,
+  "brier_improvement": -0.02266711977653513
+}

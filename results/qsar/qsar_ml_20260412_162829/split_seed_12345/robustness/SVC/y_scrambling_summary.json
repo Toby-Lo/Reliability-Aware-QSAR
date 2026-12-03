@@ -1,0 +1,16 @@
+{
+  "model": "SVC",
+  "task": "classification",
+  "n_permutations": 500,
+  "actual_metric": 0.9501582278481012,
+  "perm_metric_mean": 0.4859264240506329,
+  "perm_metric_std": 0.16337769502734983,
+  "z_score": 2.841463785615012,
+  "p_value": 0.001996007984031936,
+  "actual_roc_auc": 0.9501582278481012,
+  "actual_mcc": 0.7420489800513143,
+  "perm_roc_auc_mean": 0.4859264240506329,
+  "perm_roc_auc_std": 0.16337769502734983,
+  "perm_mcc_mean": 0.0001259125680103942,
+  "perm_mcc_std": 0.021868347642383244
+}

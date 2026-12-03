@@ -1,0 +1,10 @@
+{
+  "split_seed": 9,
+  "model": "LR",
+  "method": "isotonic",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.042793776567266836,
+  "brier_calibrated": 0.04358995962459251,
+  "brier_improvement": -0.0007961830573256709
+}

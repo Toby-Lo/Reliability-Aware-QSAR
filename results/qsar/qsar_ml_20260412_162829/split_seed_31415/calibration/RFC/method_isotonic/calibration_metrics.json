@@ -1,0 +1,10 @@
+{
+  "split_seed": 31415,
+  "model": "RFC",
+  "method": "isotonic",
+  "calibration_source": "dev",
+  "n_samples": 419,
+  "brier_raw": 0.009248446433306816,
+  "brier_calibrated": 0.009420595471445707,
+  "brier_improvement": -0.00017214903813889126
+}

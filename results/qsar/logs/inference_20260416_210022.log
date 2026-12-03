@@ -1,0 +1,39 @@
+2026-04-16 21:00:22,921 | INFO | Starting QSAR virtual screening inference. Log file: data/NSD2/inference_20260416_210022.log
+2026-04-16 21:00:22,931 | INFO | ==================================================
+2026-04-16 21:00:22,932 | INFO | VALIDATING INPUT DATA SCHEMA
+2026-04-16 21:00:22,932 | INFO | Input parquet contains 2078 columns.
+2026-04-16 21:00:22,932 | INFO | Sample columns from input: ['smiles', 'molecule_chembl_id', 'pIC50', 'standard_value', 'label', 'MW', 'AlogP', 'HBD', 'HBA', 'morgan_0']...
+2026-04-16 21:00:22,932 | INFO | âœ… Found ID column: 'zinc_id' (will be mapped to 'zinc_id')
+2026-04-16 21:00:22,932 | INFO | âœ… All 129 fingerprint columns present.
+2026-04-16 21:00:22,932 | INFO | âœ… All 20 descriptor columns present.
+2026-04-16 21:00:22,932 | INFO | SCHEMA VALIDATION PASSED.
+2026-04-16 21:00:22,932 | INFO | ==================================================
+2026-04-16 21:00:22,944 | INFO | --- Pre-flight Sanity Check ---
+2026-04-16 21:00:22,944 | INFO |   ID found   : Yes
+2026-04-16 21:00:22,944 | INFO |   FP dim     : 129 (Expect: 129)
+2026-04-16 21:00:22,944 | INFO |   Desc dim   : 20 (Expect: 20)
+2026-04-16 21:00:22,944 | INFO |   Total dim  : 149 (Expect: 149)
+2026-04-16 21:00:22,944 | INFO | --- Check Passed. Starting Full Inference ---
+2026-04-16 21:00:22,944 | INFO | Virtual screening inference configuration:
+2026-04-16 21:00:22,944 | INFO |   Run dir    : /home/lotus/projects/1.5.1ml_simple_QSAR/models_out/qsar_ml_20260412_162829
+2026-04-16 21:00:22,944 | INFO |   Split dir  : /home/lotus/projects/1.5.1ml_simple_QSAR/models_out/qsar_ml_20260412_162829/split_seed_12345
+2026-04-16 21:00:22,944 | INFO |   Input      : data/NSD2/nsd2_dev_set_seed12345.parquet
+2026-04-16 21:00:22,944 | INFO |   Output     : data/NSD2/dev_set_validation_result.parquet
+2026-04-16 21:00:22,944 | INFO |   Model      : SVC (requested_calibration=isotonic, used=isotonic)
+2026-04-16 21:00:22,944 | INFO |   Seed       : 12345
+2026-04-16 21:00:22,944 | INFO |   Features   : n_fp=129 n_desc=20 total=149
+2026-04-16 21:00:22,945 | INFO |   Threshold  : 0.722000 (auto)
+2026-04-16 21:00:22,945 | INFO |   Batch size : 100,000
+2026-04-16 21:00:22,945 | INFO |   SMILES val : rdkit
+2026-04-16 21:00:22,945 | INFO | AD integration active: ['weights', 'pca', 'scaler', 'train_fps', 'train_desc']
+2026-04-16 21:00:22,954 | INFO | ==================================================
+2026-04-16 21:00:22,954 | INFO | VALIDATING INPUT DATA SCHEMA
+2026-04-16 21:00:22,955 | INFO | Input parquet contains 2078 columns.
+2026-04-16 21:00:22,955 | INFO | Sample columns from input: ['smiles', 'molecule_chembl_id', 'pIC50', 'standard_value', 'label', 'MW', 'AlogP', 'HBD', 'HBA', 'morgan_0']...
+2026-04-16 21:00:22,955 | INFO | âœ… Found ID column: 'zinc_id' (will be mapped to 'zinc_id')
+2026-04-16 21:00:22,955 | INFO | âœ… All 129 fingerprint columns present.
+2026-04-16 21:00:22,955 | INFO | âœ… All 20 descriptor columns present.
+2026-04-16 21:00:22,955 | INFO | SCHEMA VALIDATION PASSED.
+2026-04-16 21:00:22,955 | INFO | ==================================================
+2026-04-16 21:00:22,955 | INFO | Detected ID column: 'zinc_id', will map to 'zinc_id' in output.
+2026-04-16 21:00:23,121 | INFO | ✅ Success! Output saved to: data/NSD2/dev_set_validation_result.parquet
