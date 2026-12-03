@@ -1,0 +1,5 @@
+,qsar_0p5_ad_0p2_admet_0p3,qsar_0p6_ad_0p2_admet_0p2,qsar_0p4_ad_0p3_admet_0p3,qsar_0p5_ad_0p3_admet_0p2
+qsar_0p5_ad_0p2_admet_0p3,1.0,0.84,0.88,0.86
+qsar_0p6_ad_0p2_admet_0p2,0.84,1.0,0.74,0.96
+qsar_0p4_ad_0p3_admet_0p3,0.88,0.74,1.0,0.78
+qsar_0p5_ad_0p3_admet_0p2,0.86,0.96,0.78,1.0

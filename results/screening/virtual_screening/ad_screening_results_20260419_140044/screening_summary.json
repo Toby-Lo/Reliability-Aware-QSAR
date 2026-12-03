@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-04-19T14:00:52.464093",
+  "parameters": {
+    "input_file": "models_out/qsar_ml_20260412_162829/virtual_screening/zinc_predictions_20260419_114731.parquet",
+    "ad_power": 2.0,
+    "top_n": 10000,
+    "top_percent": 0.1,
+    "ad_threshold": 0.3,
+    "use_shrinkage": true,
+    "output_dir": "models_out/qsar_ml_20260412_162829/virtual_screening/ad_screening_results_20260419_140044"
+  },
+  "total_molecules": 33519,
+  "candidates_selected": 10000,
+  "top_100_mean_qsar_ad_rank_score_raw": 0.09609438249333913,
+  "top_100_mean_qsar_prob": 0.7635754346847534,
+  "top_100_mean_ad_score": 0.3562421500682831,
+  "overall_mean_qsar_ad_rank_score_raw": 0.020721936898295174,
+  "overall_mean_qsar_prob": 0.1998615860939026,
+  "overall_mean_ad_score": 0.32203003764152527
+}

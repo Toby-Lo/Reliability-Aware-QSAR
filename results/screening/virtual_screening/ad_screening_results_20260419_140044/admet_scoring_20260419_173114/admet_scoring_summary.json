@@ -1,0 +1,72 @@
+{
+  "timestamp": "2026-04-19T17:31:15.272353",
+  "input_parquet": "models_out/qsar_ml_20260412_162829/virtual_screening/ad_screening_results_20260419_140044/top1000_full_info.parquet",
+  "admetlab_file": "models_out/qsar_ml_20260412_162829/virtual_screening/admet/qsar_top1000_admet.csv",
+  "admet_smiles_col": "raw_smiles",
+  "include_bbb": false,
+  "include_dili": true,
+  "include_excretion": false,
+  "mode": "default",
+  "weights_config": null,
+  "component_weights_used": {
+    "absorption": 0.25,
+    "distribution": 0.15,
+    "metabolism": 0.25,
+    "excretion": 0.0,
+    "toxicity": 0.35
+  },
+  "endpoint_weights_used": {
+    "absorption": {
+      "caco2": 0.4,
+      "hia": 0.3,
+      "logs": 0.3
+    },
+    "distribution": {
+      "ppb": 0.8,
+      "bbb": 0.2
+    },
+    "metabolism": {
+      "cyp3a4_inh": 0.5,
+      "cyp2d6_inh": 0.5
+    },
+    "excretion": {
+      "cl_plasma": 0.5,
+      "t_half": 0.5
+    },
+    "toxicity": {
+      "herg": 0.3333333333333333,
+      "ames": 0.3333333333333333,
+      "dili": 0.3333333333333333
+    }
+  },
+  "used_endpoint_columns": {
+    "hia": "hia",
+    "caco2": "caco2",
+    "logs": "logS",
+    "ppb": "PPB",
+    "cyp3a4_inh": "CYP3A4-inh",
+    "cyp2d6_inh": "CYP2D6-inh",
+    "herg": "hERG",
+    "ames": "Ames",
+    "dili": "DILI"
+  },
+  "n_input": 1000,
+  "n_scored": 1000,
+  "n_input_columns": 19,
+  "n_output_columns": 44,
+  "final_score_raw_stats": {
+    "min": 0.4179534614086151,
+    "mean": 0.5525340437889099,
+    "max": 0.7135997414588928
+  },
+  "final_score_stats": {
+    "min": 0.0,
+    "mean": 0.4552081227302551,
+    "max": 1.0
+  },
+  "admet_score_stats": {
+    "min": 0.2981512248516083,
+    "mean": 0.5514488816261292,
+    "max": 0.7387615442276001
+  }
+}

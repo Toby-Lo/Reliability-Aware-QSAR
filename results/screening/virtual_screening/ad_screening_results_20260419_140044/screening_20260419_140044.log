@@ -1,0 +1,27 @@
+2026-04-19 14:00:44,140 | INFO | Starting optimized AD-aware virtual screening ranking...
+2026-04-19 14:00:44,140 | INFO | Input file: models_out/qsar_ml_20260412_162829/virtual_screening/zinc_predictions_20260419_114731.parquet
+2026-04-19 14:00:44,140 | INFO | Output directory: models_out/qsar_ml_20260412_162829/virtual_screening/ad_screening_results_20260419_140044
+2026-04-19 14:00:44,140 | INFO | Loading merged predictions and AD scores from: models_out/qsar_ml_20260412_162829/virtual_screening/zinc_predictions_20260419_114731.parquet
+2026-04-19 14:00:44,140 | INFO | File size: 427.8 MB
+2026-04-19 14:00:51,498 | INFO | Normalized zinc_id dtype: object -> string
+2026-04-19 14:00:51,901 | INFO | Loaded 7,881,879 records with both predictions and AD scores
+2026-04-19 14:00:51,901 | INFO | Applying AD threshold filtering and scoring...
+2026-04-19 14:00:52,004 | INFO | AD threshold filtering: 7,881,879 → 33,519 (0.4% retention)
+2026-04-19 14:00:52,282 | INFO | Ranking candidates by final score...
+2026-04-19 14:00:52,463 | INFO | Selected top 10000 candidates
+2026-04-19 14:00:52,464 | INFO | Generating screening summary...
+2026-04-19 14:00:52,464 | INFO | Saving outputs to: models_out/qsar_ml_20260412_162829/virtual_screening/ad_screening_results_20260419_140044
+2026-04-19 14:00:52,653 | INFO | Saved ranked results to: models_out/qsar_ml_20260412_162829/virtual_screening/ad_screening_results_20260419_140044/ranked_results.parquet
+2026-04-19 14:00:52,689 | INFO | Saved top candidates to: models_out/qsar_ml_20260412_162829/virtual_screening/ad_screening_results_20260419_140044/top_candidates.parquet
+2026-04-19 14:00:52,689 | INFO | Saved summary to: models_out/qsar_ml_20260412_162829/virtual_screening/ad_screening_results_20260419_140044/screening_summary.json
+2026-04-19 14:00:52,691 | INFO | ============================================================
+2026-04-19 14:00:52,691 | INFO | SCREENING SUMMARY
+2026-04-19 14:00:52,691 | INFO | ============================================================
+2026-04-19 14:00:52,691 | INFO | Total molecules processed: 33,519
+2026-04-19 14:00:52,691 | INFO | Candidates selected: 10,000
+2026-04-19 14:00:52,691 | INFO | Top 100 mean rank score (raw): 0.0961
+2026-04-19 14:00:52,691 | INFO | Top 100 mean qsar_prob: 0.7636
+2026-04-19 14:00:52,691 | INFO | Top 100 mean ad_score: 0.3562
+2026-04-19 14:00:52,692 | INFO | Overall mean rank score (raw): 0.0207
+2026-04-19 14:00:52,692 | INFO | ============================================================
+2026-04-19 14:00:52,692 | INFO | Optimized AD-aware screening ranking completed successfully!

@@ -1,0 +1,7 @@
+scheme_left,scheme_right,top_n,overlap_count,overlap_ratio,jaccard
+qsar_0p5_ad_0p2_admet_0p3,qsar_0p6_ad_0p2_admet_0p2,50,42,0.84,0.7241379310344828
+qsar_0p5_ad_0p2_admet_0p3,qsar_0p4_ad_0p3_admet_0p3,50,44,0.88,0.7857142857142857
+qsar_0p5_ad_0p2_admet_0p3,qsar_0p5_ad_0p3_admet_0p2,50,43,0.86,0.7543859649122807
+qsar_0p6_ad_0p2_admet_0p2,qsar_0p4_ad_0p3_admet_0p3,50,37,0.74,0.5873015873015873
+qsar_0p6_ad_0p2_admet_0p2,qsar_0p5_ad_0p3_admet_0p2,50,48,0.96,0.9230769230769231
+qsar_0p4_ad_0p3_admet_0p3,qsar_0p5_ad_0p3_admet_0p2,50,39,0.78,0.639344262295082

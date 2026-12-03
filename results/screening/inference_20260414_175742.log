@@ -1,0 +1,39 @@
+2026-04-14 17:57:42,952 | INFO | Starting QSAR virtual screening inference. Log file: /home/wiky/TobyLo/Project/1.2QSAR-simple-ml/models_out/qsar_ml_20260412_162829/virtual_screening/inference_20260414_175742.log
+2026-04-14 17:57:42,969 | INFO | ==================================================
+2026-04-14 17:57:42,969 | INFO | VALIDATING INPUT DATA SCHEMA
+2026-04-14 17:57:42,969 | INFO | Input parquet contains 2070 columns.
+2026-04-14 17:57:42,969 | INFO | Sample columns from input: ['zinc_id', 'smiles', 'morgan_0', 'morgan_1', 'morgan_2', 'morgan_3', 'morgan_4', 'morgan_5', 'morgan_6', 'morgan_7']...
+2026-04-14 17:57:42,969 | INFO | ✅ Found ID column: 'zinc_id' (will be mapped to 'zinc_id')
+2026-04-14 17:57:42,969 | INFO | ✅ All 129 fingerprint columns present.
+2026-04-14 17:57:42,969 | INFO | ✅ All 20 descriptor columns present.
+2026-04-14 17:57:42,969 | INFO | SCHEMA VALIDATION PASSED.
+2026-04-14 17:57:42,969 | INFO | ==================================================
+2026-04-14 17:57:42,993 | INFO | --- Pre-flight Sanity Check ---
+2026-04-14 17:57:42,993 | INFO |   ID found   : Yes
+2026-04-14 17:57:42,993 | INFO |   FP dim     : 129 (Expect: 129)
+2026-04-14 17:57:42,993 | INFO |   Desc dim   : 20 (Expect: 20)
+2026-04-14 17:57:42,993 | INFO |   Total dim  : 149 (Expect: 149)
+2026-04-14 17:57:42,993 | INFO | --- Check Passed. Starting Full Inference ---
+2026-04-14 17:57:42,994 | INFO | Virtual screening inference configuration:
+2026-04-14 17:57:42,994 | INFO |   Run dir    : /home/wiky/TobyLo/Project/1.2QSAR-simple-ml/models_out/qsar_ml_20260412_162829
+2026-04-14 17:57:42,994 | INFO |   Split dir  : /home/wiky/TobyLo/Project/1.2QSAR-simple-ml/models_out/qsar_ml_20260412_162829/split_seed_12345
+2026-04-14 17:57:42,994 | INFO |   Input      : data/database/zinc_test_5k_features.parquet
+2026-04-14 17:57:42,994 | INFO |   Output     : /home/wiky/TobyLo/Project/1.2QSAR-simple-ml/models_out/qsar_ml_20260412_162829/virtual_screening/zinc_predictions_20260414_175742.parquet
+2026-04-14 17:57:42,994 | INFO |   Model      : SVC (requested_calibration=isotonic, used=isotonic)
+2026-04-14 17:57:42,994 | INFO |   Seed       : 12345
+2026-04-14 17:57:42,994 | INFO |   Features   : n_fp=129 n_desc=20 total=149
+2026-04-14 17:57:42,994 | INFO |   Threshold  : 0.722000 (auto)
+2026-04-14 17:57:42,994 | INFO |   Batch size : 100,000
+2026-04-14 17:57:42,994 | INFO |   SMILES val : rdkit
+2026-04-14 17:57:43,010 | INFO | ==================================================
+2026-04-14 17:57:43,010 | INFO | VALIDATING INPUT DATA SCHEMA
+2026-04-14 17:57:43,010 | INFO | Input parquet contains 2070 columns.
+2026-04-14 17:57:43,010 | INFO | Sample columns from input: ['zinc_id', 'smiles', 'morgan_0', 'morgan_1', 'morgan_2', 'morgan_3', 'morgan_4', 'morgan_5', 'morgan_6', 'morgan_7']...
+2026-04-14 17:57:43,010 | INFO | ✅ Found ID column: 'zinc_id' (will be mapped to 'zinc_id')
+2026-04-14 17:57:43,010 | INFO | ✅ All 129 fingerprint columns present.
+2026-04-14 17:57:43,011 | INFO | ✅ All 20 descriptor columns present.
+2026-04-14 17:57:43,011 | INFO | SCHEMA VALIDATION PASSED.
+2026-04-14 17:57:43,011 | INFO | ==================================================
+2026-04-14 17:57:43,011 | INFO | Detected ID column: 'zinc_id', will map to 'zinc_id' in output.
+2026-04-14 17:57:44,226 | ERROR | [Batch 0] Schema mismatch or write error: "name 'AD_Score' present in the specified schema is not found in the columns or index"
+2026-04-14 17:57:44,229 | INFO | ✅ Success! Output saved to: /home/wiky/TobyLo/Project/1.2QSAR-simple-ml/models_out/qsar_ml_20260412_162829/virtual_screening/zinc_predictions_20260414_175742.parquet
